@@ -6,14 +6,17 @@
   <title>Игра с гоблинами</title>
 </head>
 <body>
-  <div class="game">
+  <div class="game" id="game-container">
     <h1>Игра с гоблинами</h1>
+
     <div class="stats">
       <p>Счёт: <span id="score">0</span></p>
-      <p>Пропущено: <span id="misses">0</span> из 5</p>
+      <p>Пропущено: <span id="misses">0</span> / 5</p>
     </div>
+
     <div class="board" id="board"></div>
-    <div id="game-over" class="game-over hidden">
+
+    <div id="game-over" class="game-over">
       Игра окончена!<br>Вы пропустили 5 гоблинов.
     </div>
   </div>
